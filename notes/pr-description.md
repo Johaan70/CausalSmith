@@ -62,12 +62,16 @@ Counterexample, with observed `x, r, y`, latent `u`, edges `u→x`, `u→r`, `x�
 - `{r}` and `{x, r}` form a hedge, so `idAlgorithm` returns `false`.
 - Every inhabited class has a one-element `Ω y`, so the query is identified for every `Ω`.
 
-This argument is written up in `notes/part-b-analysis.md`. It is not formalized, and that
+This argument is written up in
+[`notes/part-b-analysis.md`](https://github.com/Johaan70/CausalSmith/blob/bridge-notes/notes/part-b-analysis.md). It is not formalized, and that
 file is not part of this PR. The same note sketches the hypothesis-free variant: run the
 checker on `G` with the nodes that have no latent parent isolated.
 
 The `NotIdentifiable` overview says only what Lean proves: `hlat` is not proved necessary
 there, and it points to that note.
+
+As asked by email: if you prefer the hypothesis-free variant, or a change to the positivity
+notion instead, I can follow up in a separate PR.
 
 ## Contents
 
